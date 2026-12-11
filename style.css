@@ -1,0 +1,15 @@
+/* 讓畫布置中，背景是深色 */
+body {
+  margin: 0;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 畫布本身：黑底加白框 */
+canvas {
+  background: #000;
+  border: 2px solid #fff;
+}
